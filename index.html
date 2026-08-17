@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mohammed Afzal | AFZAL OS</title>
+    <meta name="description" content="AFZAL OS is Mohammed Afzal's interactive portfolio for AI products, web systems, automation, and digital experiences.">
+    <link rel="canonical" href="https://afzalxq.me/">
+    <meta property="og:title" content="Mohammed Afzal | AFZAL OS">
+    <meta property="og:description" content="AI Builder · Data Science · Web Systems. Explore real work, systems, journey, and contact routes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://afzalxq.me/">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="manifest" href="public/site.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mohammed Afzal",
+        "url": "https://afzalxq.me",
+        "jobTitle": "Data Science student and AI-focused builder",
+        "address": { "@type": "PostalAddress", "addressLocality": "Puttur", "addressRegion": "Karnataka", "addressCountry": "IN" },
+        "sameAs": ["https://github.com/beastdrgo", "https://www.linkedin.com/in/mohammed-afzal-amosx"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#desktop">Skip to desktop</a>
+    <div id="boot" class="boot" role="dialog" aria-labelledby="boot-title" aria-modal="true">
+      <div class="boot-card">
+        <img src="assets/placeholders/afzal-mark.svg" alt="AFZAL OS mark" width="64" height="64">
+        <p class="system-chip">AFZAL OS v0.1</p>
+        <h1 id="boot-title">Loading Mohammed Afzal's portfolio OS</h1>
+        <p>Preparing projects, case files, proof vault, AI lab, voice surface, and media controls.</p>
+        <div class="boot-progress" aria-hidden="true"><span></span></div>
+        <button class="button secondary" id="skipBoot" type="button">Skip Boot</button>
+      </div>
+    </div>
+
+    <main id="desktop" class="desktop" tabindex="-1">
+      <div class="wallpaper" aria-hidden="true">
+        <div class="grid-layer"></div>
+        <div class="scan-line"></div>
+      </div>
+
+      <header class="system-bar" aria-label="System navigation">
+        <button class="mark-button" data-open-app="work" aria-label="Open Work">
+          <img src="assets/placeholders/afzal-mark.svg" alt="" width="28" height="28">
+          <span>AFZAL OS</span>
+        </button>
+        <nav class="system-nav" aria-label="Primary">
+          <button data-open-app="work">Work</button>
+          <button data-open-app="proof">Proof</button>
+          <button data-open-app="journey">Journey</button>
+          <button id="searchButton" type="button">Search</button>
+        </nav>
+        <div class="theme-switcher" role="group" aria-label="Theme">
+          <button data-theme="day" type="button">Day</button>
+          <button data-theme="night" type="button">Night</button>
+          <button data-theme="dark" type="button">Dark</button>
+        </div>
+        <button class="status-pill" data-open-app="booking" type="button">
+          <span class="status-dot"></span>
+          <span>Available TBD</span>
+        </button>
+        <time id="systemTime" class="system-time" datetime=""></time>
+      </header>
+
+      <section class="desktop-stage" aria-label="AFZAL OS desktop">
+        <aside class="daily-widget draggable-widget" id="dailyWidget">
+          <div class="widget-title">
+            <span>Daily Transmission</span>
+            <span class="status-dot"></span>
+          </div>
+          <time id="dailyDate"></time>
+          <p id="dailyMessage">BUILD SOMETHING.</p>
+          <button class="button tiny" data-open-app="whiteboard" type="button">Add a Quick Sticky</button>
+          <small>AFZAL OS / local-only workspace</small>
+        </aside>
+
+        <section class="identity-panel" aria-labelledby="ownerName">
+          <p class="eyebrow">AI Builder / Data Science / Web Systems</p>
+          <h1 id="ownerName">Mohammed Afzal</h1>
+          <p class="descriptor" aria-live="polite"><span id="descriptorText">AFZAL OS</span></p>
+          <p class="positioning">I build AI-powered products, intelligent systems, websites and digital experiences that turn ideas into working products.</p>
+          <div class="identity-actions">
+            <button class="button primary" data-open-app="contact" type="button">Let's Build Something</button>
+            <button class="button secondary" data-open-app="work" type="button">Explore My Work</button>
+          </div>
+        </section>
+
+        <section class="app-grid" id="appGrid" aria-label="Applications"></section>
+
+        <aside class="proof-strip" aria-label="Proof summary">
+          <p>Proof mode</p>
+          <strong>No fabricated metrics.</strong>
+          <span>Live projects are listed; results and testimonials remain TBD until approved.</span>
+        </aside>
+      </section>
+
+      <div class="companion" id="companion" role="group" aria-label="AFZAL OS companion">
+        <button class="companion-body" id="companionButton" type="button" aria-label="Companion state: idle">
+          <span class="companion-face" aria-hidden="true"></span>
+          <span class="companion-feet" aria-hidden="true"></span>
+        </button>
+        <div class="companion-panel">
+          <span id="companionState">idle</span>
+          <button id="resetCompanion" type="button">Reset</button>
+        </div>
+      </div>
+
+      <a class="folded-call" href="mailto:mohammedafzalxq@gmail.com?subject=Build%20an%20OS%20portfolio" aria-label="Contact Mohammed Afzal to build this OS">
+        <span>Want this for yourself?</span>
+        <strong>Book a call</strong>
+      </a>
+
+      <section class="mobile-call-card" aria-label="Contact callout">
+        <p>Want this for yourself?</p>
+        <a class="button primary" href="mailto:mohammedafzalxq@gmail.com?subject=Build%20an%20OS%20portfolio">Start a project inquiry</a>
+      </section>
+
+      <section class="media-player" aria-label="Music player">
+        <button id="prevTrack" type="button" aria-label="Previous track">Prev</button>
+        <button id="playPause" type="button" aria-label="Play">Play</button>
+        <button id="nextTrack" type="button" aria-label="Next track">Next</button>
+        <span id="trackTitle">No approved audio supplied</span>
+        <input id="volume" type="range" min="0" max="1" step="0.05" value="0.5" aria-label="Volume">
+      </section>
+
+      <nav class="dock" aria-label="Dock"></nav>
+      <section class="window-layer" id="windowLayer" aria-live="polite"></section>
+    </main>
+
+    <div class="command-palette" id="commandPalette" role="dialog" aria-modal="true" aria-labelledby="commandTitle" hidden>
+      <div class="command-shell">
+        <h2 id="commandTitle">Search AFZAL OS</h2>
+        <input id="commandInput" type="search" autocomplete="off" placeholder="Search apps, projects, services..." aria-label="Search apps, projects, services">
+        <div id="commandResults" class="command-results" role="listbox"></div>
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

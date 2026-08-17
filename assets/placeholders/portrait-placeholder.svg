@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">A clearly marked placeholder reserved for Mohammed Afzal's approved production portrait.</desc>
+  <rect width="720" height="720" rx="48" fill="#080A0F"/>
+  <circle cx="360" cy="270" r="104" fill="#18243A" stroke="#2F8CFF" stroke-width="8"/>
+  <path d="M178 600c26-108 95-164 182-164s156 56 182 164" fill="#111827" stroke="#75E6FF" stroke-width="8"/>
+  <text x="360" y="650" text-anchor="middle" fill="#F7F2E8" font-family="Arial, sans-serif" font-size="28" font-weight="700">APPROVED PORTRAIT TBD</text>
+</svg>
