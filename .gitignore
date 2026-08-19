@@ -1,0 +1,11 @@
+# QA / scratch
+.DS_Store
+_*.html
+_*.mjs
+_*.png
+_iconsheet.png
+_mob.mjs
+_mobtest.html
+_preview-*.png
+_shot-*.png
+node_modules/

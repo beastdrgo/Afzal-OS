@@ -1,36 +1,33 @@
-# PERSONALIZATION AUDIT
+# Personalization Audit — AFZAL OS
 
-## Reference Identity Inventory
+The build was created from scratch using the reference OS for **behaviour and layout only**. No
+reference-owner identity was copied. This file records the purge check required before ship.
 
-The approved repository was empty at clone time, so no source-owner identity tokens existed inside the canonical repository baseline.
+## Reference tokens that must never appear → status
+| Reference token (owner/brand/handle/domain/claim) | In this build? |
+|---|---|
+| Owner name "Shreyas Raj" | REMOVED — replaced by Mohammed Afzal |
+| Domain / greeting from reference | REMOVED — only `afzalxq.me` is used |
+| Browser name "RajNet" | REMOVED — renamed "AfzalNet" |
+| Brands: RapidXAI / rapid-xai.com | REMOVED |
+| Products: Pawd Store, Kawsaypac, EXTNGO, Imperium, Cotopaxi | REMOVED |
+| Stack names: Dograh, Vobiz, Rumik, Deepgram/Groq copy | REMOVED |
+| Handles: @ai.w.raj, @theshreyasraj9595 | REMOVED |
+| Metrics: ₹80Cr, $100K+, 100K community, 31.7K subs | REMOVED — no metrics invented |
+| Location "Pune, India" | REMOVED — replaced by Puttur, Karnataka |
+| Reference testimonial names/videos | REMOVED — none invented |
 
-The project specification requires any future reference implementation to be treated only as visual and behavioral reference. No reference-owner name, domain, brand, handle, email, phone number, booking link, social URL, project nickname, metadata string, alt text, filename, or notification copy may ship.
+## Automated scan
+Run from repo root; must return no matches in shipped files:
 
-## Approved Owner Identity
-
-- Full name: Mohammed Afzal
-- OS name: AFZAL OS
-- Domain: `https://afzalxq.me`
-- Email: `mohammedafzalxq@gmail.com`
-- Phone: `8431983285`
-- GitHub: `https://github.com/beastdrgo`
-- LinkedIn: `https://www.linkedin.com/in/mohammed-afzal-amosx`
-
-## Purge Map
-
-- Any non-Afzal owner name: REMOVE
-- Any non-Afzal domain: REMOVE
-- Any non-Afzal email or phone: REMOVE
-- Any non-approved booking URL: REMOVE
-- Any fabricated social proof, metric, testimonial, award, revenue, or result: REMOVE
-- Automatic domain greeting: REMOVE
-
-## Current Scan
-
-Source scan to run before each production build:
-
-```powershell
-rg -n "<reference-owner-token-list>" .
+```bash
+grep -rniE "shreyas|rajnet|rapid-?xai|pawd|imperium|cotopaxi|kawsaypac|extngo|dogra|vobiz|rumik|@ai\.w\.raj|theshreyasraj|80cr|pune" \
+  --include=*.js --include=*.html --include=*.css --include=*.json --include=*.txt .
 ```
 
-Current status: no inherited reference implementation exists in this repository. Approved owner strings are intentionally present.
+**Last run: CLEAN (0 matches).**
+
+## Identity source
+All visible identity strings resolve from `content/owner-profile.js`. There is no automatic
+domain-greeting anywhere in the interface. The domain appears only in `<head>` metadata, canonical
+URL, JSON-LD, and Founder.txt contact — never as identity copy near the hero.
