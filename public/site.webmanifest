@@ -1,9 +1,0 @@
-{
-  "name": "AFZAL OS",
-  "short_name": "AFZAL OS",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#080a0f",
-  "theme_color": "#2f8cff",
-  "description": "Mohammed Afzal's personal AI operating system portfolio."
-}
